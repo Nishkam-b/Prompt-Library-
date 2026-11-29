@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcategories\u002F[slug]","\u002Fcollections\u002F[slug]","\u002Fprompts\u002F[slug]","\u002Fprompts\u002F[slug]\u002Fopengraph-image","\u002Fshortcodes\u002F[slug]","\u002Fshortcodes\u002F[slug]\u002Fopengraph-image"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

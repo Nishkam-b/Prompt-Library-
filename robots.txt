@@ -1,0 +1,11 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /saved
+Disallow: /search
+Disallow: /prompts?*q=
+Disallow: /shortcodes/builder?
+
+Host: https://nishtek.in/Prompt-Library-
+Sitemap: https://nishtek.in/Prompt-Library-/sitemap.xml
